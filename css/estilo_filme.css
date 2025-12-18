@@ -1,0 +1,216 @@
+/* ============================================================
+   1. CONFIGURAÇÕES GERAIS (ESTILO DO CORPO DA PÁGINA)
+   ============================================================ */
+
+
+body {
+    font-family: sans-serif;
+    /* Define uma letra simples e fácil de ler */
+    background-color: #1b2b3a;
+    /* Cor de fundo azulzinha clara para acalmar o olhar */
+    margin: 0;
+    /* Remove espaços vazios nas bordas da tela */
+    color: #333;
+    /* Cor do texto (cinza escuro) para não cansar a vista */
+}
+
+
+/* ============================================================
+   2. MENU (PARTE DE CIMA DO SITE)
+   ============================================================ */
+
+
+.menu {
+    background-color: rgb(0, 0, 0);
+    /* Deixa o fundo do menu branco */
+    padding: 20px;
+    /* Cria um espaço interno para o conteúdo não ficar apertado */
+    display: flex;
+    /* Coloca os itens (logo e links) um ao lado do outro */
+    justify-content: space-between;
+    /* Empurra o logo para a esquerda e os links para a direita */
+    align-items: center;
+    /* Alinha tudo bem no meio (na altura) */
+    border-bottom: 5px solid #e24a4a;
+    /* Cria aquela linha azul grossa embaixo do menu */
+}
+
+
+.logo {
+    font-size: 24px;
+    /* Tamanho da letra do nome do site */
+    font-weight: bold;
+    /* Deixa a letra "gordinha" (negrito) */
+    color: #e24a4a;
+    /* Cor azul do nome do site */
+}
+
+
+.links a {
+    margin-left: 20px;
+    /* Dá um espaço entre um link e outro */
+    text-decoration: none;
+    /* Tira o sublinhado debaixo das palavras */
+    color: #555;
+    /* Cor cinza para os links do menu */
+    font-weight: bold;
+    /* Deixa os links destacados */
+}
+
+
+/* ============================================================
+   3. CABEÇALHO (TÍTULO DA PÁGINA)
+   ============================================================ */
+
+
+.cabecalho {
+    text-align: center;
+    /* Coloca o título e o texto no centro da tela */
+    padding: 40px;
+    /* Dá um espaço em cima e embaixo do título */
+    color: #e24a4a;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   4. ÁREA DOS JOGOS (GRID / GRADE)
+   ============================================================ */
+
+
+.container-filmes {
+    display: grid;
+    /* Organiza os cartões em formato de grade (como uma tabela) */
+    /* Faz os cartões se ajustarem sozinhos conforme o tamanho da tela */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    /* Cria um buraquinho (espaço) entre cada cartão */
+    padding: 20px;
+    /* Espaço nas laterais da grade */
+    max-width: 1000px;
+    /* Limita a largura para o site não ficar espalhado demais */
+    margin: 0 auto;
+    /* Centraliza a grade toda no meio da página */
+}
+
+
+/* ============================================================
+   5. O CARTÃO DE JOGO (INDIVIDUAL)
+   ============================================================ */
+
+
+.cartao {
+    background-color: rgb(60, 60, 60);
+    /* Fundo branco para o cartão */
+    border-radius: 15px;
+    /* Deixa as pontas do cartão arredondadas e suaves */
+    overflow: hidden;
+    /* Garante que a foto não saia para fora das pontas arredondadas */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* Cria uma sombra leve para o cartão parecer real */
+    border: 2px solid transparent;
+    /* Deixa uma borda "invisível" preparada para o efeito de mouse */
+    transition: 0.3s;
+    /* Deixa qualquer movimento do cartão mais suave e lento */
+    color: #DDD;
+}
+
+
+/* Efeito quando o aluno passa o mouse por cima do cartão */
+.cartao:hover {
+    border: 2px solid #4A90E2;
+    /* Faz aparecer a borda azul */
+    transform: scale(1.02);
+    /* Aumenta o tamanho do cartão bem pouquinho (efeito de foco) */
+}
+
+
+.cartao-imagem {
+    width: 100%;
+    /* A foto ocupa toda a largura do cartão */
+    height: 150px;
+    /* Define uma altura fixa para todas as fotos ficarem iguais */
+    object-fit: cover;
+    /* Corta a foto de um jeito que ela não fique amassada */
+}
+
+
+.cartao-texto {
+    padding: 15px;
+    /* Espaço para o nome do jogo não encostar na borda */
+    text-align: center;
+    /* Centraliza o nome do jogo */
+}
+
+
+/* ============================================================
+   6. RODAPÉ (FINAL DA PÁGINA E REDES SOCIAIS)
+   ============================================================ */
+
+
+.rodape {
+    background-color: rgb(0, 0, 0);
+    /* Fundo branco para o final da página */
+    text-align: center;
+    /* Centraliza tudo no rodapé */
+    padding: 30px;
+    /* Dá um espaço interno para o texto respirar */
+    margin-top: 40px;
+    /* Empurra o rodapé para longe dos jogos */
+    border-top: 2px solid #DDD;
+    /* Cria uma linha cinza fininha no topo do rodapé */
+    color: aliceblue;
+}
+
+
+/* Organiza os logos das redes sociais */
+.redes-sociais {
+    display: flex;
+    /* Coloca os logos um ao lado do outro */
+    justify-content: center;
+    /* Centraliza o grupo de logos */
+    gap: 25px;
+    /* Dá um espaço entre um logo e outro */
+    margin-top: 15px;
+    /* Espaço entre o texto e os logos */
+}
+
+
+/* Estilo dos Logos (Imagens) */
+.logo-social {
+    width: 40px;
+    /* Largura do ícone */
+    height: 40px;
+    /* Altura do ícone */
+    object-fit: contain;
+    /* Garante que o desenho do logo apareça inteiro */
+    transition: transform 0.3s ease;
+    /* Faz o efeito de crescer ser suave */
+}
+
+
+/* Efeito quando o aluno passa o mouse no logo social */
+.logo-social:hover {
+    transform: scale(1.2);
+    /* Aumenta o logo (dá um feedback visual de que é clicável) */
+    filter: brightness(1.1);
+    /* Deixa o logo um pouquinho mais brilhante */
+}
+
+
+/* Ajuste do link que envolve o logo */
+.link-social {
+    text-decoration: none;
+    /* Garante que não apareça riscos embaixo do logo */
+    display: inline-block;
+    /* Permite que o link aceite o tamanho do logo */
+}
